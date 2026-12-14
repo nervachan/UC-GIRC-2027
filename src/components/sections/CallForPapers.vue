@@ -1,9 +1,10 @@
 <script setup lang="ts">
 const milestones = [
-  { date: 'Sep 30, 2026', label: 'Abstract Deadline' },
-  { date: 'Oct 31, 2026', label: 'Full Paper Submission' },
-  { date: 'Jan 30, 2027', label: 'Camera-Ready' },
-  { date: 'Mar 23–26, 2027', label: 'Conference' },
+  { date: 'Dec 31, 2026', label: 'Abstract Deadline' },
+  { date: 'Jan 26, 2027', label: 'Full Paper Submission' },
+  { date: 'Feb 26, 2027', label: 'Notification of Acceptance' },
+  { date: 'Mar 30, 2027', label: 'Camera-Ready Submission' },
+  { date: 'May 12–14, 2027', label: 'Conference Proper' },
 ]
 
 const benefits = [
@@ -27,17 +28,16 @@ const benefits = [
       </div>
 
       <!-- Milestone timeline -->
-      <ol class="timeline" v-reveal>
+      <div class="timeline" v-reveal>
         <span class="timeline-track" aria-hidden="true"></span>
-        <li v-for="(m, i) in milestones" :key="m.label" class="timeline-step">
+        <div v-for="m in milestones" :key="m.label" class="timeline-step">
           <div class="timeline-node">
             <span class="timeline-dot"></span>
           </div>
-          <p class="timeline-phase">Step {{ i + 1 }}</p>
           <p class="timeline-date">{{ m.date }}</p>
           <p class="timeline-label">{{ m.label }}</p>
-        </li>
-      </ol>
+        </div>
+      </div>
 
       <!-- Conversion panel -->
       <div class="cfp-panel" v-reveal>
@@ -75,16 +75,16 @@ const benefits = [
 .timeline {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
   margin-bottom: clamp(3rem, 6vw, 4.5rem);
 }
 
 .timeline-track {
   position: absolute;
   top: 11px;
-  left: 12.5%;
-  right: 12.5%;
+  left: 10%;
+  right: 10%;
   height: 2px;
   background: linear-gradient(90deg, var(--brand-canopy), var(--leaf-300));
   opacity: 0.5;
@@ -94,7 +94,8 @@ const benefits = [
   position: relative;
   z-index: 1;
   text-align: center;
-  padding-inline: 0.5rem;
+  min-width: 0;
+  padding-inline: 0.25rem;
 }
 
 .timeline-node {
@@ -121,25 +122,19 @@ const benefits = [
   background: var(--brand-canopy);
 }
 
-.timeline-phase {
-  font-size: 0.68rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--moss-500);
-  font-weight: 600;
-}
-
 .timeline-date {
   font-family: var(--font-serif);
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--brand-forest);
   margin: 0.3rem 0 0.15rem;
+  white-space: nowrap;
 }
 
 .timeline-label {
   font-size: 0.92rem;
   color: var(--text-muted);
+  white-space: nowrap;
 }
 
 /* ---- Conversion panel ---- */
@@ -206,6 +201,18 @@ const benefits = [
 }
 
 @media (max-width: 820px) {
+  .timeline {
+    gap: 0.35rem;
+  }
+
+  .timeline-date {
+    font-size: 1rem;
+  }
+
+  .timeline-label {
+    font-size: 0.78rem;
+  }
+
   .cfp-panel {
     grid-template-columns: 1fr;
   }
@@ -246,10 +253,6 @@ const benefits = [
 
   .timeline-node {
     margin-bottom: 0;
-  }
-
-  .timeline-phase {
-    grid-column: 2;
   }
 
   .timeline-date,

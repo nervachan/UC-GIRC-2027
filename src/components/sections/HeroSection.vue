@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const facts = [
-  { label: 'Dates', value: 'Mar 23–26, 2027' },
-  { label: 'Venue', value: 'Baguio City, PH' },
+  { label: 'Dates', value: 'May 12–14, 2027' },
+  { label: 'Venue', value: 'Baguio City' },
   { label: 'Tracks', value: '4 Research Themes' },
   { label: 'Proceedings', value: 'Scopus Pathway' },
 ]
@@ -34,12 +34,11 @@ const facts = [
       <div class="hero-copy">
         <p class="eyebrow" v-reveal>Flagship International Research Conference</p>
         <h1 id="hero-title" v-reveal="{ delay: 80 }">
-          International Conference on<br />
-          Smart Systems <span class="hero-year">2027</span>
+          Global Conference on<br />
+          Innovation, Resilience and Convergence <span class="hero-year">2027</span>
         </h1>
         <p class="hero-theme" v-reveal="{ delay: 160 }">
-          AIoT, Artificial Intelligence, and Digital Transformation for Natural Hazards and
-          Resilient Futures
+          Bridging Disciplines, Technologies, and Communities for Sustainable and Resilient Futures
         </p>
 
         <div class="hero-actions" v-reveal="{ delay: 240 }">

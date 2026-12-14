@@ -1,6 +1,8 @@
 <script setup lang="ts">
 interface Domain {
+  number: number
   title: string
+  description: string
   icon: string
 }
 
@@ -9,36 +11,40 @@ const strokeAttrs =
 
 const domains: Domain[] = [
   {
-    title: 'Science, Engineering & Technology Innovations',
-    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>`,
+    number: 1,
+    title: 'Innovation, Smart Systems, AI, and Data Science',
+    description: 'AI/ML, analytics, robotics, IoT, quantum computing, software engineering, and emerging technologies.',
+    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><circle cx="12" cy="12" r="1"/></svg>`,
   },
   {
-    title: 'Digital Transformation, AI & Emerging Technologies',
-    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>`,
+    number: 2,
+    title: 'Natural Hazards, Climate, Environment, and Resilience',
+    description: 'Disaster risk, GIS, seismology, remote sensing, disaster reduction, and climate adaptation.',
+    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/><path d="M7 7l10 10M17 7l-3 5-7 5"/></svg>`,
   },
   {
-    title: 'Disaster Risk Reduction, Climate & Sustainability',
-    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>`,
+    number: 3,
+    title: 'Health, Well-being, and Public Safety',
+    description: 'Nursing, allied health, mental health, geriatric care, epidemiology, forensic, and emergency preparedness.',
+    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><path d="M22 12h-4l-3 9L9 3l-3 9H2"/><circle cx="17" cy="5" r="3"/></svg>`,
   },
   {
-    title: 'Governance, Policy, Law & Institutional Development',
-    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><path d="M3 21h18"/><path d="M5 21V8l7-4 7 4v13"/><path d="M9 21v-6h6v6"/></svg>`,
+    number: 4,
+    title: 'Education, Humanities, Arts, and Sciences',
+    description: 'Teaching and learning, culture, indigenous knowledge, communication, law, justice, ethics and public policy.',
+    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/><path d="M22 10v6"/></svg>`,
   },
   {
-    title: 'Business, Economics, Entrepreneurship & Industry',
-    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><path d="M23 6l-9.5 9.5-5-5L1 18"/><path d="M17 6h6v6"/></svg>`,
+    number: 5,
+    title: 'Business, Entrepreneurship, Tourism, and Hospitality Management',
+    description: 'Accounting, finance, enterprise, hospitality, tourism, sustainable management, and commercialization.',
+    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><rect x="3" y="10" width="18" height="11" rx="1"/><path d="M3 15h18M8 10V7h8v3M12 15v6"/><circle cx="12" cy="18" r="1"/></svg>`,
   },
   {
-    title: 'Health, Well-being & Human Security',
-    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>`,
-  },
-  {
-    title: 'Education, Culture, Arts & Social Development',
-    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>`,
-  },
-  {
-    title: 'Community Engagement, Indigenous Knowledge & Inclusion',
-    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>`,
+    number: 6,
+    title: 'Sustainable Communities, Built Environment, and Design',
+    description: 'Engineering, architecture, fine arts, resilient infrastructure, renewable energy, planning, and inclusive design.',
+    icon: `<svg viewBox="0 0 24 24" ${strokeAttrs}><path d="M3 21V10l9-7 9 7v11"/><path d="M7 21v-7h10v7M7 14h10M12 3v18"/></svg>`,
   },
 ]
 </script>
@@ -60,10 +66,13 @@ const domains: Domain[] = [
           v-for="(domain, i) in domains"
           :key="domain.title"
           class="domain-card"
-          v-reveal="{ delay: (i % 4) * 80 }"
+          v-reveal="{ delay: (i % 3) * 80 }"
         >
-          <span class="domain-icon" v-html="domain.icon"></span>
-          <p class="domain-title">{{ domain.title }}</p>
+          <span class="domain-icon" v-html="domain.icon" aria-hidden="true"></span>
+          <div class="domain-copy">
+            <p class="domain-title"><span class="domain-number">{{ domain.number }}.</span> {{ domain.title }}</p>
+            <p class="domain-description">{{ domain.description }}</p>
+          </div>
         </li>
       </ul>
     </div>
@@ -73,18 +82,19 @@ const domains: Domain[] = [
 <style scoped>
 .domain-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
 }
 
 .domain-card {
   display: flex;
-  flex-direction: column;
-  gap: 1.1rem;
-  padding: 1.7rem 1.5rem;
+  align-items: flex-start;
+  gap: 0.9rem;
+  min-height: 170px;
+  padding: 1.35rem 1.25rem;
   border-radius: var(--radius-md);
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid var(--border-strong);
   box-shadow: var(--shadow-xs);
   transition:
     transform 0.28s ease,
@@ -102,24 +112,41 @@ const domains: Domain[] = [
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 52px;
-  height: 52px;
-  border-radius: 14px;
-  background: linear-gradient(150deg, rgba(58, 106, 58, 0.14), rgba(58, 106, 58, 0.05));
-  color: var(--brand-canopy);
+  flex: 0 0 58px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--brand-forest);
+  color: #ffffff;
+  box-shadow: 0 0 0 5px rgba(43, 80, 43, 0.08);
 }
 
 .domain-icon :deep(svg) {
-  width: 26px;
-  height: 26px;
+  width: 34px;
+  height: 34px;
+}
+
+.domain-copy {
+  min-width: 0;
+}
+
+.domain-number {
+  color: var(--brand-forest);
 }
 
 .domain-title {
-  font-family: var(--font-serif);
-  font-size: 1.18rem;
-  font-weight: 600;
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 700;
   color: var(--brand-forest);
-  line-height: 1.25;
+  line-height: 1.35;
+}
+
+.domain-description {
+  margin-top: 0.45rem;
+  font-size: 0.74rem;
+  line-height: 1.55;
+  color: var(--text-muted);
 }
 
 @media (max-width: 900px) {
