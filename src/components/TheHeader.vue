@@ -58,11 +58,13 @@ onBeforeUnmount(() => {
           {{ link.label }}
         </a>
         <a
-          href="#call-for-papers"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSc2alTlqi129Cz-Jk6uV7QvMGlgd8R04VW9mTpmtZ9b4Xx54w/viewform?usp=publish-editor"
+          target="_blank"
+          rel="noopener noreferrer"
           class="button button--primary button--sm nav-cta"
           @click="closeMenu"
         >
-          Call for Papers
+          Register
         </a>
       </nav>
 

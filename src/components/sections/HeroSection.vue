@@ -42,7 +42,22 @@ const facts = [
         </p>
 
         <div class="hero-actions" v-reveal="{ delay: 240 }">
-          <a class="button button--on-dark" href="#call-for-papers">Call for Papers</a>
+          <a
+            class="button button--on-dark"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSc2alTlqi129Cz-Jk6uV7QvMGlgd8R04VW9mTpmtZ9b4Xx54w/viewform?usp=publish-editor"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Register
+          </a>
+          <a
+            class="button button--outline-light"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSeIMBHyQvoaJIaFIZbzgdQIznhbaQDfOTJX4iWitWT3Utj0GA/viewform?usp=dialog"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Submit Abstract or Full Paper
+          </a>
           <a class="button button--outline-light" href="#tracks">Explore Tracks</a>
         </div>
 

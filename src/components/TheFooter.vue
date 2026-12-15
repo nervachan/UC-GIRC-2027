@@ -68,8 +68,13 @@ const year = 2027
           Governor Pack Road<br />
           Baguio City, Philippines
         </p>
-        <a class="button button--outline-light button--sm footer-cta" href="#call-for-papers">
-          Call for Papers
+        <a
+          class="button button--outline-light button--sm footer-cta"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSc2alTlqi129Cz-Jk6uV7QvMGlgd8R04VW9mTpmtZ9b4Xx54w/viewform?usp=publish-editor"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Register
         </a>
       </div>
     </div>
